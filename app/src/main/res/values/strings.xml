@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">ScrollGuard</string>
+    <string name="accessibility_service_description">ScrollGuard uses this permission to detect when apps you\'ve chosen to limit (like Instagram or YouTube) come to the foreground, so it can track your time in them. It does not read screen content.</string>
+</resources>
